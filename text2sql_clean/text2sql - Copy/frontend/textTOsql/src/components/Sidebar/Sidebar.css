@@ -1,0 +1,155 @@
+.sidebar {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: #000205;
+    padding: 25px 15px;
+    width: 300px; /* Adjust width as needed */
+  }
+  
+  .sidebar img {
+    width: 20px;
+  }
+  
+  .sidebar .menu {
+    display: block;
+    margin-left: 10px;
+    cursor: pointer;
+  }
+  
+  .sidebar .new-chat {
+    margin-top: 50px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 15px;
+    background-color: #E6EAF1;
+    border-radius: 50px;
+    font-size: 14px;
+    color: grey;
+    cursor: pointer;
+  }
+  
+  .sidebar .recent {
+    display: flex;
+    flex-direction: column;
+    animation: fadeIn 1.5s;
+  }
+  
+  .sidebar .recent-title {
+    margin: 30px 0 20px 0;
+  }
+  
+  .sidebar .recent-entry {
+    display: flex;
+    align-items: start;
+    gap: 10px;
+    padding: 10px;
+    padding-right: 40px;
+    border-radius: 50px;
+    color: #282828;
+    cursor: pointer;
+  }
+  
+  .sidebar .recent-entry:hover {
+    background-color: #E2E6EB;
+  }
+  
+  .sidebar .main-bottom {
+    margin-top: auto; /* Pushes the search box to the bottom */
+    padding-top: 20px; /* Spacing above the search box */
+    width: 100%;
+    padding-left:0px;
+  }
+  
+  .sidebar .search-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #FFFFFF;
+    padding: 10px;
+    border-radius: 50px;
+    width: 250px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Optional: Add a shadow */
+  }
+  
+  .sidebar .search-box input {
+    flex: 1;
+    background: transparent;
+    border: none;
+    outline: none;
+    padding: 8px;
+    font-size: 16px;
+    color: #333;
+  }
+  
+  .sidebar .search-box .search-box-icon img {
+    width: 20px;
+    cursor: pointer;
+  }
+  
+  @media (max-width: 600px) {
+    .sidebar {
+      width: 100%;
+      padding: 15px;
+    }
+    .sidebar .search-box {
+      padding: 5px;
+    }
+  }
+  .mode-toggle {
+    margin-top: 20px;
+    text-align: center;
+  }
+  
+  .mode-toggle input[type="checkbox"] {
+    cursor: pointer;
+    width: 40px;
+    height: 20px;
+    appearance: none;
+    background-color: #e12626;
+    border-radius: 10px;
+    position: relative;
+    outline: none;
+  }
+  
+  .mode-toggle input[type="checkbox"]:checked {
+    background-color: #28a745;
+  }
+  
+  .mode-toggle input[type="checkbox"]::after {
+    content: "";
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    width: 16px;
+    height: 16px;
+    background-color: white;
+    border-radius: 50%;
+    transition: 0.3s;
+  }
+  
+  .mode-toggle input[type="checkbox"]:checked::after {
+    left: 22px;
+  }
+  
+  .mode-display {
+    margin-top: 10px;
+    font-weight: bold;
+    color: #333;
+    text-align: center;
+  }
+  .mode-dropdown {
+    margin: 10px 0;
+    display: flex;
+    align-items: center;
+  }
+  
+  .mode-dropdown select {
+    padding: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    background-color: #f9f9f9;
+    font-size: 14px;
+  }
+  
